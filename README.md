@@ -12,7 +12,8 @@ Windows 10/11 a 64 bit.
 Estrai lo ZIP e avvia `CiArpeSDS.exe`; al primo avvio scrivi l'indirizzo IP dello scanner. Guida completa:
 tasto INFO nel programma. Windows può mostrare "Editore sconosciuto": *Ulteriori informazioni* → *Esegui
 comunque*. La prova dura 14 giorni dal primo avvio; poi la licenza (29 € una tantum, PayPal) si attiva con il
-pulsante ATTIVA. Condizioni: https://ciarpe2.github.io/CiArpeSDS/condizioni.html
+pulsante ATTIVA (nella nota del pagamento scrivi «CiArpeSDS» e l'email che userai per attivare: il codice arriva
+lì). Condizioni: https://ciarpe2.github.io/CiArpeSDS/condizioni.html
 
 Video (1.0.5): https://youtu.be/hDrxl9KxfYM
 
