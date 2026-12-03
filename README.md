@@ -26,5 +26,10 @@ Contatti: ciarpeservizio@gmail.com
 CiArpeSDS controls the Uniden SDS200 scanner from a Windows PC over the home network: network audio,
 scanner RF waterfall, search, channel list editor (USB), recordings and phone listening. Free 14-day trial,
 then a 29 € one-time licence.
+**Current version: 1.0.10** ([release notes, English below the Italian](RELEASE_NOTES_1.0.10.md)): start-up windows now follow
+your language. Extract the ZIP and run `CiArpeSDS.exe`; at first start type the scanner's IP address. Windows may show
+"Unknown publisher": *More info* → *Run anyway*. To buy, write «CiArpeSDS» and your email in the PayPal note: the
+activation code is sent there.
 Website: https://www.criservizi.it/ciarpesds/en/ · Download: https://github.com/ciarpe2/CiArpeSDS/releases/latest
+Video: https://youtu.be/2xZJvyBu20s
 Not affiliated with Uniden.
