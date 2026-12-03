@@ -4,7 +4,7 @@ Lo scanner **Uniden SDS200** comandato dal PC sulla rete di casa: audio in rete,
 ricerca DA–A, lista dei canali con lettura/scrittura USB, registrazioni, avvisi e ascolto dal telefono.
 Windows 10/11 a 64 bit.
 
-## Versione attuale: 1.0.9 – prova gratuita 14 giorni, licenza 29 €
+## Versione attuale: 1.0.10 – prova gratuita 14 giorni, licenza 29 €
 
 - Sito: https://www.criservizi.it/ciarpesds/ (anche https://ciarpe2.github.io/CiArpeSDS/)
 - Download: https://github.com/ciarpe2/CiArpeSDS/releases/latest
@@ -17,7 +17,7 @@ lì). Condizioni: https://ciarpe2.github.io/CiArpeSDS/condizioni.html
 
 Video: https://youtu.be/2xZJvyBu20s
 
-Novità: [1.0.9](RELEASE_NOTES_1.0.9.md) · [1.0.8](RELEASE_NOTES_1.0.8.md) · [1.0.6](RELEASE_NOTES_1.0.6.md) · [1.0.5](RELEASE_NOTES_1.0.5.md) · [1.0.4](RELEASE_NOTES_1.0.4.md) · [1.0.1](RELEASE_NOTES_1.0.1.md) · [1.0.0](RELEASE_NOTES_1.0.0.md)
+Novità: [1.0.10](RELEASE_NOTES_1.0.10.md) · [1.0.9](RELEASE_NOTES_1.0.9.md) · [1.0.8](RELEASE_NOTES_1.0.8.md) · [1.0.6](RELEASE_NOTES_1.0.6.md) · [1.0.5](RELEASE_NOTES_1.0.5.md) · [1.0.4](RELEASE_NOTES_1.0.4.md) · [1.0.1](RELEASE_NOTES_1.0.1.md) · [1.0.0](RELEASE_NOTES_1.0.0.md)
 
 Contatti: ciarpeservizio@gmail.com
 
