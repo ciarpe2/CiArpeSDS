@@ -4,7 +4,7 @@ Lo scanner **Uniden SDS200** comandato dal PC sulla rete di casa: audio in rete,
 ricerca DA–A, lista dei canali con lettura/scrittura USB, registrazioni, avvisi e ascolto dal telefono.
 Windows 10/11 a 64 bit.
 
-## Versione attuale: 1.0.13 – prova gratuita 14 giorni, licenza 29 €
+## Versione attuale: 1.0.14 – prova gratuita 14 giorni, licenza 29 €
 
 - Sito: https://www.criservizi.it/ciarpesds/ (anche https://ciarpe2.github.io/CiArpeSDS/)
 - Download: https://github.com/ciarpe2/CiArpeSDS/releases/latest
@@ -17,7 +17,7 @@ lì). Condizioni: https://ciarpe2.github.io/CiArpeSDS/condizioni.html
 
 Video: https://youtu.be/2xZJvyBu20s
 
-Novità: [1.0.13](RELEASE_NOTES_1.0.13.md) · [1.0.12](RELEASE_NOTES_1.0.12.md) · [1.0.11](RELEASE_NOTES_1.0.11.md) · [1.0.10](RELEASE_NOTES_1.0.10.md) · [1.0.9](RELEASE_NOTES_1.0.9.md) · [1.0.8](RELEASE_NOTES_1.0.8.md) · [1.0.6](RELEASE_NOTES_1.0.6.md) · [1.0.5](RELEASE_NOTES_1.0.5.md) · [1.0.4](RELEASE_NOTES_1.0.4.md) · [1.0.1](RELEASE_NOTES_1.0.1.md) · [1.0.0](RELEASE_NOTES_1.0.0.md)
+Novità: [1.0.14](RELEASE_NOTES_1.0.14.md) · [1.0.13](RELEASE_NOTES_1.0.13.md) · [1.0.12](RELEASE_NOTES_1.0.12.md) · [1.0.11](RELEASE_NOTES_1.0.11.md) · [1.0.10](RELEASE_NOTES_1.0.10.md) · [1.0.9](RELEASE_NOTES_1.0.9.md) · [1.0.8](RELEASE_NOTES_1.0.8.md) · [1.0.6](RELEASE_NOTES_1.0.6.md) · [1.0.5](RELEASE_NOTES_1.0.5.md) · [1.0.4](RELEASE_NOTES_1.0.4.md) · [1.0.1](RELEASE_NOTES_1.0.1.md) · [1.0.0](RELEASE_NOTES_1.0.0.md)
 
 Contatti: ciarpeservizio@gmail.com
 
@@ -26,7 +26,8 @@ Contatti: ciarpeservizio@gmail.com
 CiArpeSDS controls the Uniden SDS200 scanner from a Windows PC over the home network: network audio,
 scanner RF waterfall, search, channel list editor (USB), recordings and phone listening. Free 14-day trial,
 then a 29 € one-time licence.
-**Current version: 1.0.13** ([release notes, English below the Italian](RELEASE_NOTES_1.0.13.md)): rebuilt noise reduction, an Adjustments window with automatic notch, Hold on DMR/P25 talkgroups, phone remote with PIN, smooth RF waterfall;
+**Current version: 1.0.14** ([release notes, English below the Italian](RELEASE_NOTES_1.0.14.md)): smooth audio waveform, easy-to-see update notice, DMR map that stays still while scanning, Decoder tab fully in English;
+1.0.13 brought a rebuilt noise reduction, an Adjustments window with automatic notch, Hold on DMR/P25 talkgroups, phone remote with PIN, smooth RF waterfall;
 1.0.12 added the new version notice and one-click update. Extract the ZIP and run `CiArpeSDS.exe`; at first start type the scanner's IP address. Windows may show
 "Unknown publisher": *More info* → *Run anyway*. To buy, write «CiArpeSDS» and your email in the PayPal note: the
 activation code is sent there.
