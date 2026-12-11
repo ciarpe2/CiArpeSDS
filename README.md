@@ -15,7 +15,7 @@ comunque*. La prova dura 14 giorni dal primo avvio; poi la licenza (29 € una t
 pulsante ATTIVA (nella nota del pagamento scrivi «CiArpeSDS» e l'email che userai per attivare: il codice arriva
 lì). Condizioni: https://ciarpe2.github.io/CiArpeSDS/condizioni.html
 
-Video: https://youtu.be/2xZJvyBu20s
+Video: https://youtu.be/bs3rdbW4-YA
 
 Novità: [1.0.15](RELEASE_NOTES_1.0.15.md) · [1.0.14](RELEASE_NOTES_1.0.14.md) · [1.0.13](RELEASE_NOTES_1.0.13.md) · [1.0.12](RELEASE_NOTES_1.0.12.md) · [1.0.11](RELEASE_NOTES_1.0.11.md) · [1.0.10](RELEASE_NOTES_1.0.10.md) · [1.0.9](RELEASE_NOTES_1.0.9.md) · [1.0.8](RELEASE_NOTES_1.0.8.md) · [1.0.6](RELEASE_NOTES_1.0.6.md) · [1.0.5](RELEASE_NOTES_1.0.5.md) · [1.0.4](RELEASE_NOTES_1.0.4.md) · [1.0.1](RELEASE_NOTES_1.0.1.md) · [1.0.0](RELEASE_NOTES_1.0.0.md)
 
@@ -33,5 +33,5 @@ then a 29 € one-time licence.
 "Unknown publisher": *More info* → *Run anyway*. To buy, write «CiArpeSDS» and your email in the PayPal note: the
 activation code is sent there.
 Website: https://www.criservizi.it/ciarpesds/en/ · Download: https://github.com/ciarpe2/CiArpeSDS/releases/latest
-Video: https://youtu.be/2xZJvyBu20s
+Video: https://youtu.be/bs3rdbW4-YA
 Not affiliated with Uniden.
