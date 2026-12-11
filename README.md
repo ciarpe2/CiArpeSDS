@@ -2,7 +2,7 @@
 
 Lo scanner **Uniden SDS200** comandato dal PC sulla rete di casa: audio in rete, cascata RF dello scanner,
 ricerca DA–A, lista dei canali con lettura/scrittura USB, registrazioni, avvisi e ascolto dal telefono.
-Windows 10/11 a 64 bit.
+Windows 10/11 a 64 bit; PC con almeno 8 GB di RAM, 4 core e 2 GB liberi (16 GB consigliati con la trascrizione aerei attiva).
 
 ## Versione attuale: 1.0.14 – prova gratuita 14 giorni, licenza 29 €
 
