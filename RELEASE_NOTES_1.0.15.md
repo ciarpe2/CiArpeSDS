@@ -1,6 +1,6 @@
 ## CiArpeSDS 1.0.15
 
-**English below** · Prova gratuita di 14 giorni, poi licenza 29 EUR · 14-day free trial, then a 29 EUR license
+**English below** · Prova gratuita di 14 giorni, poi licenza 39 EUR · 14-day free trial, then a 39 EUR license
 
 ### Novità
 

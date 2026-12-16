@@ -4,14 +4,14 @@ Lo scanner **Uniden SDS200** comandato dal PC sulla rete di casa: audio in rete,
 ricerca DA–A, lista dei canali con lettura/scrittura USB, registrazioni, avvisi e ascolto dal telefono.
 Windows 10/11 a 64 bit; PC con almeno 8 GB di RAM, 4 core e 2 GB liberi (16 GB consigliati con la trascrizione aerei attiva).
 
-## Versione attuale: 1.0.15 – prova gratuita 14 giorni, licenza 29 €
+## Versione attuale: 1.0.15 – prova gratuita 14 giorni, licenza 39 €
 
 - Sito: https://www.criservizi.it/ciarpesds/ (anche https://ciarpe2.github.io/CiArpeSDS/)
 - Download: https://github.com/ciarpe2/CiArpeSDS/releases/latest
 
 Estrai lo ZIP e avvia `CiArpeSDS.exe`; al primo avvio scrivi l'indirizzo IP dello scanner. Guida completa:
 tasto INFO nel programma. Windows può mostrare "Editore sconosciuto": *Ulteriori informazioni* → *Esegui
-comunque*. La prova dura 14 giorni dal primo avvio; poi la licenza (29 € una tantum, PayPal) si attiva con il
+comunque*. La prova dura 14 giorni dal primo avvio; poi la licenza (39 € una tantum, PayPal) si attiva con il
 pulsante ATTIVA (nella nota del pagamento scrivi «CiArpeSDS» e l'email che userai per attivare: il codice arriva
 lì). Condizioni: https://ciarpe2.github.io/CiArpeSDS/condizioni.html
 
@@ -25,7 +25,7 @@ Contatti: ciarpeservizio@gmail.com
 
 CiArpeSDS controls the Uniden SDS200 scanner from a Windows PC over the home network: network audio,
 scanner RF waterfall, search, channel list editor (USB), recordings and phone listening. Free 14-day trial,
-then a 29 € one-time licence.
+then a 39 € one-time licence.
 **Current version: 1.0.15** ([release notes, English below the Italian](RELEASE_NOTES_1.0.15.md)): new drawn SDS200 front panel with every control working, audio graph that always scrolls, steady frequency and display while scanning, desktop shortcut that follows the new version;
 1.0.14 brought a smooth audio waveform, an easy-to-see update notice, a DMR map that stays still while scanning and a Decoder tab fully in English;
 1.0.13 brought a rebuilt noise reduction, an Adjustments window with automatic notch, Hold on DMR/P25 talkgroups, phone remote with PIN, smooth RF waterfall;
