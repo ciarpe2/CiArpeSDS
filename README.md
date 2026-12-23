@@ -4,7 +4,7 @@ Lo scanner **Uniden SDS200** comandato dal PC sulla rete di casa: audio in rete,
 ricerca DA–A, lista dei canali con lettura/scrittura USB, registrazioni, avvisi e ascolto dal telefono.
 Windows 10/11 a 64 bit; PC con almeno 8 GB di RAM, 4 core e 2 GB liberi (16 GB consigliati con la trascrizione aerei attiva).
 
-## Versione attuale: 1.0.22 – prova gratuita 14 giorni, licenza 39 €
+## Versione attuale: 1.0.23 – prova gratuita 14 giorni, licenza 39 €
 
 - Sito: https://www.criservizi.it/ciarpesds/ (anche https://ciarpe2.github.io/CiArpeSDS/)
 - Download: https://github.com/ciarpe2/CiArpeSDS/releases/latest
@@ -17,7 +17,7 @@ lì). Condizioni: https://ciarpe2.github.io/CiArpeSDS/condizioni.html
 
 Video: https://youtu.be/bs3rdbW4-YA
 
-Novità: [1.0.22](RELEASE_NOTES_1.0.22.md) · [1.0.21](RELEASE_NOTES_1.0.21.md) · [1.0.20](RELEASE_NOTES_1.0.20.md) · [1.0.19](RELEASE_NOTES_1.0.19.md) · [1.0.18](RELEASE_NOTES_1.0.18.md) · [1.0.17](RELEASE_NOTES_1.0.17.md) · [1.0.16](RELEASE_NOTES_1.0.16.md) · [1.0.15](RELEASE_NOTES_1.0.15.md) · [1.0.14](RELEASE_NOTES_1.0.14.md) · [1.0.13](RELEASE_NOTES_1.0.13.md) · [1.0.12](RELEASE_NOTES_1.0.12.md) · [1.0.11](RELEASE_NOTES_1.0.11.md) · [1.0.10](RELEASE_NOTES_1.0.10.md) · [1.0.9](RELEASE_NOTES_1.0.9.md) · [1.0.8](RELEASE_NOTES_1.0.8.md) · [1.0.6](RELEASE_NOTES_1.0.6.md) · [1.0.5](RELEASE_NOTES_1.0.5.md) · [1.0.4](RELEASE_NOTES_1.0.4.md) · [1.0.1](RELEASE_NOTES_1.0.1.md) · [1.0.0](RELEASE_NOTES_1.0.0.md)
+Novità: [1.0.23](RELEASE_NOTES_1.0.23.md) · [1.0.22](RELEASE_NOTES_1.0.22.md) · [1.0.21](RELEASE_NOTES_1.0.21.md) · [1.0.20](RELEASE_NOTES_1.0.20.md) · [1.0.19](RELEASE_NOTES_1.0.19.md) · [1.0.18](RELEASE_NOTES_1.0.18.md) · [1.0.17](RELEASE_NOTES_1.0.17.md) · [1.0.16](RELEASE_NOTES_1.0.16.md) · [1.0.15](RELEASE_NOTES_1.0.15.md) · [1.0.14](RELEASE_NOTES_1.0.14.md) · [1.0.13](RELEASE_NOTES_1.0.13.md) · [1.0.12](RELEASE_NOTES_1.0.12.md) · [1.0.11](RELEASE_NOTES_1.0.11.md) · [1.0.10](RELEASE_NOTES_1.0.10.md) · [1.0.9](RELEASE_NOTES_1.0.9.md) · [1.0.8](RELEASE_NOTES_1.0.8.md) · [1.0.6](RELEASE_NOTES_1.0.6.md) · [1.0.5](RELEASE_NOTES_1.0.5.md) · [1.0.4](RELEASE_NOTES_1.0.4.md) · [1.0.1](RELEASE_NOTES_1.0.1.md) · [1.0.0](RELEASE_NOTES_1.0.0.md)
 
 Contatti: ciarpeservizio@gmail.com
 
@@ -26,7 +26,8 @@ Contatti: ciarpeservizio@gmail.com
 CiArpeSDS controls the Uniden SDS200 scanner from a Windows PC over the home network: network audio,
 scanner RF waterfall, search, channel list editor (USB), recordings and phone listening. Free 14-day trial,
 then a 39 € one-time licence.
-**Current version: 1.0.22** ([release notes, English below the Italian](RELEASE_NOTES_1.0.22.md)): APRS stations on the map (new, not yet tested with real traffic), clickable DMR callsigns, update notice every 6 hours, remaining Italian error messages translated;
+**Current version: 1.0.23** ([release notes, English below the Italian](RELEASE_NOTES_1.0.23.md)): updating also copies the aircraft transcription package, window title in English, activation window accepts trial codes provided by the author;
+1.0.22 brought: APRS stations on the map (new, not yet tested with real traffic), clickable DMR callsigns, update notice every 6 hours, remaining Italian error messages translated;
 1.0.21 brought: light MENU bar on the phone page, and the remaining Italian texts of the English version translated;
 1.0.20 brought: audio now plays on iPad and iPhone in «Listen on your phone»;
 1.0.19 brought: no more window freezing for a few seconds with many DMR radios;
