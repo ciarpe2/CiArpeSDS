@@ -5,12 +5,12 @@
 > **⚠️ Avviso del 24/12/2026 – non svuotare il Cestino.** Aggiornando in una cartella nuova, il programma NON copia
 > registrazioni, trascrizioni e copie della lista dello scanner (cartelle «registrazioni», «trascrizioni»,
 > «backup_scanner»): restano nella versione vecchia, o nel Cestino se l'hai spostata lì. Per tenerle, copia quelle
-> cartelle accanto al nuovo CiArpeSDS.exe. Impostazioni, lista e archivio vengono copiati. Correzione nella 1.0.24.
+> cartelle accanto al nuovo CiArpeSDS.exe. Impostazioni, lista e archivio vengono copiati. Corretto nella 1.0.24.
 >
 > **⚠️ Notice, 24 Dec 2026 – don't empty the Recycle Bin.** When you update to a new folder, the program does NOT copy
 > recordings, transcriptions and backups of the scanner's list (folders «registrazioni», «trascrizioni»,
 > «backup_scanner»): they stay in the old version, or in the Recycle Bin if you moved it there. To keep them, copy those
-> folders next to the new CiArpeSDS.exe. Settings, list and archive are copied. To be corrected in 1.0.24.
+> folders next to the new CiArpeSDS.exe. Settings, list and archive are copied. Corrected in 1.0.24.
 
 ### Novità
 - **Trascrizione aerei:** aggiornando il programma, il pacchetto «Trascrizione aerei» messo accanto a CiArpeSDS.exe
