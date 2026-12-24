@@ -26,6 +26,8 @@ Contatti: ciarpeservizio@gmail.com
 CiArpeSDS controls the Uniden SDS200 scanner from a Windows PC over the home network: network audio,
 scanner RF waterfall, search, channel list editor (USB), recordings and phone listening. Free 14-day trial,
 then a 39 € one-time licence.
+**⚠️ 24 Dec 2026:** when you update to a new folder, recordings, transcriptions and scanner list backups are not copied. Don't empty the Recycle Bin or delete the old version before copying them ([how](https://github.com/ciarpe2/CiArpeSDS/releases/latest)). To be corrected in 1.0.24.
+
 **Current version: 1.0.23** ([release notes, English below the Italian](RELEASE_NOTES_1.0.23.md)): updating also copies the aircraft transcription package, window title in English, activation window accepts trial codes provided by the author;
 1.0.22 brought: APRS stations on the map (new, not yet tested with real traffic), clickable DMR callsigns, update notice every 6 hours, remaining Italian error messages translated;
 1.0.21 brought: light MENU bar on the phone page, and the remaining Italian texts of the English version translated;

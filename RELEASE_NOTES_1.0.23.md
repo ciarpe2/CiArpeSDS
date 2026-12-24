@@ -2,9 +2,19 @@
 
 **English below** · Prova gratuita di 14 giorni, poi licenza 39 EUR · 14-day free trial, then a 39 EUR license
 
+> **⚠️ Avviso del 24/12/2026 – non svuotare il Cestino.** Aggiornando in una cartella nuova, il programma NON copia
+> registrazioni, trascrizioni e copie della lista dello scanner (cartelle «registrazioni», «trascrizioni»,
+> «backup_scanner»): restano nella versione vecchia, o nel Cestino se l'hai spostata lì. Per tenerle, copia quelle
+> cartelle accanto al nuovo CiArpeSDS.exe. Impostazioni, lista e archivio vengono copiati. Correzione nella 1.0.24.
+>
+> **⚠️ Notice, 24 Dec 2026 – don't empty the Recycle Bin.** When you update to a new folder, the program does NOT copy
+> recordings, transcriptions and backups of the scanner's list (folders «registrazioni», «trascrizioni»,
+> «backup_scanner»): they stay in the old version, or in the Recycle Bin if you moved it there. To keep them, copy those
+> folders next to the new CiArpeSDS.exe. Settings, list and archive are copied. To be corrected in 1.0.24.
+
 ### Novità
 - **Trascrizione aerei:** aggiornando il programma, il pacchetto «Trascrizione aerei» messo accanto a CiArpeSDS.exe
-  viene copiato da solo nella versione nuova, insieme a impostazioni, lista, registrazioni e archivio. Se la copia non
+  viene copiato da solo nella versione nuova, insieme a impostazioni, lista e archivio. Se la copia non
   riesce, il programma lo dice e non propone di spostare nel Cestino la versione vecchia.
 - **Programma in inglese:** anche il titolo della finestra è in inglese (giorni di prova rimasti, licenza attiva).
 - **Finestra di attivazione:** accetta anche i codici di prova forniti dall'autore.
@@ -26,7 +36,7 @@ Dalle versioni prima della 1.0.12: estrai la nuova versione in una cartella nuov
 
 ### New
 - **Aircraft transcription:** when you update the program, the aircraft transcription package placed next to
-  CiArpeSDS.exe is copied to the new version by itself, together with settings, list, recordings and archive. If the
+  CiArpeSDS.exe is copied to the new version by itself, together with settings, list and archive. If the
   copy fails, the program tells you and does not offer to move the old version to the Recycle Bin.
 - **Program in English:** the window title is now in English too (trial days left, licence active).
 - **Activation window:** it also accepts trial codes provided by the author.
